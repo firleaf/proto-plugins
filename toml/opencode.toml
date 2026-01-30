@@ -1,0 +1,24 @@
+name = "opencode"
+type = "cli"
+
+[platform.linux]
+download-file = "opencode-linux-{arch}.tar.gz"
+exe-path = "opencode"
+
+[platform.macos]
+download-file = "opencode-darwin-{arch}.zip"
+exe-path = "opencode"
+
+[platform.windows]
+download-file = "opencode-windows-{arch}.zip"
+exe-path = "opencode"
+
+[install]
+download-url = "https://github.com/anomalyco/opencode/releases/download/v{version}/{download_file}"
+
+[install.arch]
+aarch64 = "arm64"
+x86_64 = "x64"
+
+[resolve]
+git-url = "https://github.com/anomalyco/opencode"
