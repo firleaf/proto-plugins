@@ -1,0 +1,8 @@
+k3d = "latest"
+kubectl = "latest"
+opencode = "latest"
+
+[plugins]
+k3d = "file://toml/k3d.toml"
+kubectl = "file://toml/kubectl.toml"
+opencode = "file://toml/opencode.toml"
