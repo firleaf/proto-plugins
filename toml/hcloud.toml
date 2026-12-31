@@ -1,0 +1,26 @@
+name = "hcloud"
+type = "cli"
+
+[platform.linux]
+download-file = "hcloud-linux-{arch}.tar.gz"
+
+[platform.macos]
+download-file = "hcloud-darwin-{arch}.tar.gz"
+
+[platform.freebsd]
+download-file = "hcloud-freebsd-{arch}.tar.gz"
+
+[platform.windows]
+download-file = "hcloud-windows-{arch}.tar.gz"
+
+[install]
+checksum-url = "https://github.com/hetznercloud/cli/releases/download/v{version}/checksums.txt"
+download-url = "https://github.com/hetznercloud/cli/releases/download/v{version}/{download_file}"
+
+[install.arch]
+x86 = "386"
+x86_64 = "amd64"
+aarch64 = "arm64"
+
+[resolve]
+git-url = "https://github.com/hetznercloud/cli"
