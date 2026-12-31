@@ -1,0 +1,20 @@
+name = "typst"
+type = "cli"
+
+[platform.linux]
+download-file = "typst-{arch}-unknown-linux-musl.tar.xz"
+exe-path="typst-{arch}-unknown-linux-musl/typst"
+
+[platform.macos]
+download-file = "typst-{arch}-apple-darwin.tar.xz"
+exe-path="typst-{arch}-apple-darwin/typst"
+
+[platform.windows]
+download-file = "typst-{arch}-pc-windows-msvc.zip"
+exe-path="typst-{arch}-pc-windows-msvc/typst"
+
+[install]
+download-url = "https://github.com/typst/typst/releases/download/v{version}/{download_file}"
+
+[resolve]
+git-url = "https://github.com/typst/typst"
