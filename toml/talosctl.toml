@@ -1,0 +1,25 @@
+name = "talosctl"
+type = "cli"
+
+[platform.linux]
+download-file = "talosctl-linux-{arch}"
+
+[platform.macos]
+download-file = "talosctl-darwin-{arch}"
+
+[platform.freebsd]
+download-file = "talosctl-freebsd-{arch}"
+
+[platform.windows]
+download-file = "talosctl-windows-{arch}.exe"
+
+[install]
+download-url = "https://github.com/siderolabs/talos/releases/download/v{version}/{download_file}"
+unpack = false
+
+[install.arch]
+x86_64 = "amd64"
+aarch64 = "arm64"
+
+[resolve]
+git-url = "https://github.com/siderolabs/talos"
