@@ -1,0 +1,27 @@
+name = "kind"
+type = "cli"
+
+[platform.linux]
+download-file = "kind-linux-{arch}"
+checksum-file = "kind-linux-{arch}.sha256sum"
+
+[platform.macos]
+download-file = "kind-darwin-{arch}"
+checksum-file = "kind-darwin-{arch}.sha256sum"
+
+[platform.windows]
+download-file = "kind-windows-{arch}.exe"
+checksum-file = "kind-windows-{arch}.exe.sha256sum"
+archs = ["x86_64"]
+
+[install]
+download-url = "https://github.com/kubernetes-sigs/kind/releases/download/v{version}/{download_file}"
+checksum-url = "https://github.com/kubernetes-sigs/kind/releases/download/v{version}/{checksum_file}"
+unpack = false
+
+[install.arch]
+aarch64 = "arm64"
+x86_64 = "amd64"
+
+[resolve]
+git-url = "https://github.com/kubernetes-sigs/kind"
