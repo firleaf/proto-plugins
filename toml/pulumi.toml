@@ -1,0 +1,31 @@
+name = "pulumi"
+type = "cli"
+
+[platform.linux]
+download-file = "pulumi-v{version}-linux-{arch}.tar.gz"
+archive-prefix="pulumi"
+exe-path = "pulumi"
+checksum-file = "SHA512SUMS"
+
+[platform.macos]
+download-file = "pulumi-v{version}-darwin-{arch}.tar.gz"
+archive-prefix="pulumi"
+exe-path = "pulumi"
+checksum-file = "SHA512SUMS"
+
+[platform.windows]
+download-file = "pulumi-v{version}-windows-{arch}.zip"
+archive-prefix="pulumi"
+exe-path = "pulumi"
+checksum-file = "SHA512SUMS"
+
+[install]
+download-url = "https://github.com/pulumi/pulumi/releases/download/v{version}/{download_file}"
+checksum-url = "https://github.com/pulumi/pulumi/releases/download/v{version}/{checksum_file}"
+
+[install.arch]
+aarch64 = "arm64"
+x86_64 = "x64"
+
+[resolve]
+git-url = "https://github.com/pulumi/pulumi"
